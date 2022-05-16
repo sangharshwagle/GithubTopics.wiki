@@ -8,7 +8,8 @@
 
 # Pull Request
 * Go to the Pull requests tab on the repo to look into any existing open/closed pr or to create a new one. 
-* To create a new pr, select the base `destination branch` and compare `source branch` then click create a pull request. 
+* To create a new pr, select the _**base**_ `destination branch` and _**compare**_ `source branch` then click create a pull request.
+* To protect branches with multiple reviewers before a successful merge. Go to settings, branches, protected branches, and assign the rule. `Require a pull request before merging`
 
 
  
