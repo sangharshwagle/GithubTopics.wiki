@@ -14,5 +14,8 @@
 # Secrets
 * To create or maintain secrets to be used in your repo/CI-CD pipeline. Go to settings, secrets, actions and create a new secret. 
 
+# Actions
+* To create/maintain a CICD pipeline, code quality check, batch jobs etc. 
+
 
  
