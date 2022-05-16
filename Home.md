@@ -11,5 +11,8 @@
 * To create a new pr, select the _**base**_ `destination branch` and _**compare**_ `source branch` then click create a pull request.
 * To protect branches with multiple reviewers before a successful merge. Go to settings, branches, protected branches, and assign the rule. `Require a pull request before merging`
 
+# Secrets
+* To create or maintain secrets to be used in your repo/CI-CD pipeline. Go to settings, secrets, actions and create a new secret. 
+
 
  
