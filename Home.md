@@ -8,7 +8,7 @@
 
 # Pull Request
 * Go to the Pull requests tab on the repo to look into any existing open/closed pr or to create a new one. 
-* To create a new pr, select the base 
+* To create a new pr, select the base `destination branch` and compare `source branch` then click create a pull request. 
 
 
  
